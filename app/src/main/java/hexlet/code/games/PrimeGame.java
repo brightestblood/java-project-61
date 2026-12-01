@@ -13,7 +13,7 @@ public class PrimeGame implements Game {
         String rule = "Answer 'yes' if given number is prime. Otherwise answer 'no'.";
         String[][] roundsData = new String[Engine.ROUNDS_COUNT][2];
 
-        for (int i = 0; i < ROUNDS_COUNT; i++) {
+        for (int i = 0; i < Engine.ROUNDS_COUNT; i++) {
             int number = random.nextInt(MAX_NUMBER) + 1;
 
             roundsData[i][0] = String.valueOf(number);

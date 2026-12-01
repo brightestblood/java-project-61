@@ -13,7 +13,7 @@ public class GcdGame implements Game {
         String rule = "Find the greatest common divisor of given numbers.";
         String[][] roundsData = new String[Engine.ROUNDS_COUNT][2];
 
-        for (int i = 0; i < ROUNDS_COUNT; i++) {
+        for (int i = 0; i < Engine.ROUNDS_COUNT; i++) {
             int a = random.nextInt(MAX_NUMBER) + 1;
             int b = random.nextInt(MAX_NUMBER) + 1;
 

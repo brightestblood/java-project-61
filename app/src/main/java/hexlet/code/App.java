@@ -21,18 +21,30 @@ public class App {
         scanner.nextLine();
         System.out.println();
 
-        if (choice == 1) {
-            Cli.greetUserName();
-        } else if (choice == 2) {
-            new EvenGame().play();
-        } else if (choice == 3) {
-            new CalcGame().play();
-        } else if (choice == 4) {
-            new GcdGame().play();
-        } else if (choice == 5) {
-            new ProgressionGame().play();
-        } else if (choice == 6) {
-            new PrimeGame().play();
+        switch (choice) {
+            case 1:
+                Cli.greetUserName();
+                break;
+            case 2:
+                new EvenGame().play();
+                break;
+            case 3:
+                new CalcGame().play();
+                break;
+            case 4:
+                new GcdGame().play();
+                break;
+            case 5:
+                new ProgressionGame().play();
+                break;
+            case 6:
+                new PrimeGame().play();
+                break;
+            case 0:
+                break;
+            default:
+                System.out.println("Invalid choice!");
+                break;
         }
     }
 }

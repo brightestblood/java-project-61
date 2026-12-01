@@ -14,7 +14,7 @@ public class CalcGame implements Game {
         String rule = "What is the result of the expression?";
         String[][] roundsData = new String[Engine.ROUNDS_COUNT][2];
 
-        for (int i = 0; i < ROUNDS_COUNT; i++) {
+        for (int i = 0; i < Engine.ROUNDS_COUNT; i++) {
             int a = random.nextInt(MAX_NUMBER) + 1;
             int b = random.nextInt(MAX_NUMBER) + 1;
             String operator = OPERATORS[random.nextInt(OPERATORS.length)];

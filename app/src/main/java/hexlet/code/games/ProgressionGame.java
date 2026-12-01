@@ -17,7 +17,7 @@ public class ProgressionGame implements Game {
         String rule = "What number is missing in the progression?";
         String[][] roundsData = new String[Engine.ROUNDS_COUNT][2];
 
-        for (int i = 0; i < ROUNDS_COUNT; i++) {
+        for (int i = 0; i < Engine.ROUNDS_COUNT; i++) {
             int length = random.nextInt(MAX_LENGTH - MIN_LENGTH + 1) + MIN_LENGTH;
             int start = random.nextInt(MAX_START) + 1;
             int step = random.nextInt(MAX_STEP) + 1;
