@@ -5,14 +5,13 @@ import hexlet.code.Game;
 import java.util.Random;
 
 public class GcdGame implements Game {
-    private static final int ROUNDS_COUNT = 3;
     private static final int MAX_NUMBER = 100;
     private final Random random = new Random();
 
     @Override
     public void play() {
         String rule = "Find the greatest common divisor of given numbers.";
-        String[][] roundsData = new String[ROUNDS_COUNT][2];
+        String[][] roundsData = new String[Engine.ROUNDS_COUNT][2];
 
         for (int i = 0; i < ROUNDS_COUNT; i++) {
             int a = random.nextInt(MAX_NUMBER) + 1;

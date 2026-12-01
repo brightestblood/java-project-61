@@ -3,6 +3,10 @@ package hexlet.code;
 import java.util.Scanner;
 
 public class Engine {
+
+    public static final int ROUNDS_COUNT = 3;
+
+
     public static void play(String gameRule, String[][] roundsData) {
         Scanner scanner = new Scanner(System.in);
 

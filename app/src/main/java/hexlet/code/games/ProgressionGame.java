@@ -5,7 +5,6 @@ import hexlet.code.Game;
 import java.util.Random;
 
 public class ProgressionGame implements Game {
-    private static final int ROUNDS_COUNT = 3;
     private static final int MIN_LENGTH = 5;
     private static final int MAX_LENGTH = 10;
     private static final int MAX_START = 100;
@@ -16,7 +15,7 @@ public class ProgressionGame implements Game {
     @Override
     public void play() {
         String rule = "What number is missing in the progression?";
-        String[][] roundsData = new String[ROUNDS_COUNT][2];
+        String[][] roundsData = new String[Engine.ROUNDS_COUNT][2];
 
         for (int i = 0; i < ROUNDS_COUNT; i++) {
             int length = random.nextInt(MAX_LENGTH - MIN_LENGTH + 1) + MIN_LENGTH;
